@@ -1,11 +1,16 @@
 // ==UserScript==
 // @name         Muse Live Avatar Auto-Downloader
 // @namespace    https://muse.ai/
-// @version      1.1.0
+// @version      1.1.1
 // @description  Automatically records and downloads the Muse live avatar video + audio feed.
+// @author       alston808
 // @match        https://muse.ai/*
 // @grant        GM_registerMenuCommand
 // @run-at       document-idle
+// @homepageURL   https://github.com/alston808/muse-live-avatar-dl
+// @supportURL    https://github.com/alston808/muse-live-avatar-dl/issues
+// @updateURL     https://raw.githubusercontent.com/alston808/muse-live-avatar-dl/main/userscript.js
+// @downloadURL   https://raw.githubusercontent.com/alston808/muse-live-avatar-dl/main/userscript.js
 // ==/UserScript==
 
 (function () {

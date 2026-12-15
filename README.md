@@ -50,7 +50,7 @@ Files are named `muse-avatar-<YYYY-MM-DD_HH-MM-SS>.<webm\|mp4>` and saved to you
    - **Namespace:** `https://muse.ai/`
    - **Match:** `https://muse.ai/*`
    - **Grant:** `GM_registerMenuCommand`
-   - **Version:** `1.1.0`
+   - **Version:** `1.1.1`
 3. Paste the entire `userscript.js` (including the `// ==UserScript==` metadata block) into the code box.
 4. Add tags: `muse.ai`, `avatar`, `recorder`, `download`, `video`.
 5. Submit for review. Once approved, your script gets a public page and an `install` URL users can click in their manager.
@@ -80,11 +80,16 @@ If you mean the legacy **userscripts.org** mirror scene, most traffic has moved 
 // ==UserScript==
 // @name         Muse Live Avatar Auto-Downloader
 // @namespace    https://muse.ai/
-// @version      1.1.0
+// @version      1.1.1
 // @description  Automatically records and downloads the Muse live avatar video + audio feed.
+// @author       alston808
 // @match        https://muse.ai/*
 // @grant        GM_registerMenuCommand
 // @run-at       document-idle
+// @homepageURL   https://github.com/alston808/muse-live-avatar-dl
+// @supportURL    https://github.com/alston808/muse-live-avatar-dl/issues
+// @updateURL     https://raw.githubusercontent.com/alston808/muse-live-avatar-dl/main/userscript.js
+// @downloadURL   https://raw.githubusercontent.com/alston808/muse-live-avatar-dl/main/userscript.js
 // ==/UserScript==
 ```
 
