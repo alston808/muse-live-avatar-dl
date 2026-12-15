@@ -36,8 +36,9 @@ Files are named `muse-avatar-<YYYY-MM-DD_HH-MM-SS>.<webm\|mp4>` and saved to you
 
 ## Credits
 
-- Original author: unknown / community userscript
-- Updated and maintained by: [github.com/alston808](https://github.com/alston808)
+Original work by **[alston808](https://github.com/alston808)**.
+
+No prior Muse live avatar downloader userscript was found on GreasyFork, OpenUserJS, or GitHub, so this is an original creation — it's all alston808.
 
 ## Sharing / publishing
 
@@ -97,4 +98,10 @@ Change `@version` and push a new commit/tag each time you update; most managers 
 
 ## License
 
-This is a personal utility userscript. No warranty — use at your own risk. Respect Muse's terms of service and only record calls you're permitted to record.
+This userscript is licensed under **CC BY 4.0** (Creative Commons Attribution 4.0 International).
+
+- You are free to share and adapt it, even commercially, as long as you give appropriate credit to [alston808](https://github.com/alston808) and link to the license.
+- Full legal code: https://creativecommons.org/licenses/by/4.0/
+- See `LICENSE` in this repository.
+
+No warranty — use at your own risk. Respect Muse's terms of service and only record calls you're permitted to record.

@@ -4,6 +4,7 @@
 // @version      1.1.1
 // @description  Automatically records and downloads the Muse live avatar video + audio feed.
 // @author       alston808
+// @license      CC BY 4.0
 // @match        https://muse.ai/*
 // @grant        GM_registerMenuCommand
 // @run-at       document-idle
