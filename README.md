@@ -20,7 +20,6 @@ muse-avatar-2024-01-15_14-30-05.webm   (or .mp4, depending on browser support)
 1. Install a userscript manager — [Tampermonkey](https://www.tampermonkey.net/), [Violentmonkey](https://violentmonkey.github.io/), or [Greasemonkey](https://www.greasespot.org/).
 2. Install the script from one of:
    - **GreasyFork** — https://greasyfork.org/en/scripts/610946-muse-live-avatar-auto-downloader (live)
-   - **OpenUserJS** — not yet published there (optional mirror, see below)
    - **Raw GitHub** — `userscript.js` in this repo (install via your manager's "Install from URL")
 3. Open any Muse call page (`https://muse.ai/*`). Recording starts automatically when the avatar video goes live.
 
@@ -38,7 +37,7 @@ Files are named `muse-avatar-<YYYY-MM-DD_HH-MM-SS>.<webm\|mp4>` and saved to you
 
 Original work by **[alston808](https://github.com/alston808)**.
 
-No prior Muse live avatar downloader userscript was found on GreasyFork, OpenUserJS, or GitHub, so this is an original creation — it's all alston808.
+No prior Muse live avatar downloader userscript was found on GreasyFork or GitHub, so this is an original creation — it's all alston808.
 
 ## Sharing / publishing
 
@@ -64,14 +63,6 @@ First-time publish steps (kept for reference):
 4. Add tags: `muse.ai`, `avatar`, `recorder`, `download`, `video`.
 5. Submit for review. Once approved, your script gets a public page and an `install` URL users can click in their manager.
 
-### OpenUserJS
-
-1. Sign in at https://openuserjs.org.
-2. Click **Create Script** → **New script**.
-3. Paste the full `userscript.js` body.
-4. Set the same metadata fields as above (name, namespace, match, grant, version).
-5. Publish. OpenUserJS hosts the script and provides an install link and a raw URL you can link from GitHub.
-
 ### GitHub (this repo)
 
 - Commit `userscript.js` + this `README.md`.
@@ -83,7 +74,6 @@ First-time publish steps (kept for reference):
 
 Greasy Fork + GitHub raw is enough for most users. Optional mirrors:
 
-- **OpenUserJS** (openuserjs.org) — the main Greasy Fork alternative; good as a backup install source if Greasy Fork is ever down or slow to review. Create script there, paste `userscript.js`, publish, and link its install URL here.
 - **SleazyFork** (sleazyfork.org) — a Greasy Fork fork with looser moderation; optional mirror only.
 - **GitLab / other raw hosts** — any raw URL works as an install source, but users trust the GitHub raw link most.
 
@@ -91,7 +81,7 @@ Most users install from Greasy Fork or the GitHub raw URL; you don't need to pub
 
 ### Userscripts (userscripts.mirror)
 
-The legacy userscripts.org mirror scene is effectively dead — traffic moved to GreasyFork and OpenUserJS. Don't bother publishing there.
+The legacy userscripts.org mirror scene is effectively dead — traffic moved to GreasyFork. Don't bother publishing there.
 
 ## Metadata block (edit here to re-publish)
 
